@@ -1,4 +1,4 @@
-# MyConfigFiles
+# Dotfiles
 
 Dotfiles for my CachyOS desktop with KDE Plasma on Wayland. The current snapshot is from November 18, 2026. `old/` archives an earlier Arch Linux and bspwm setup.
 
