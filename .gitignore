@@ -3,7 +3,6 @@
 .env.*
 !.env.example
 !.env.*.example
-*.local
 .idea/
 .vscode/
 .DS_Store
@@ -15,12 +14,12 @@ Thumbs.db
 .gnupg/
 .zsh_history
 .bash_history
-.local/share/fish/fish_history
-.local/share/kwalletd/
-.config/gh/hosts.yml
-.config/rclone/rclone.conf
-.config/*/credentials.json
-.config/*/secrets.json
+**/.local/share/fish/fish_history
+**/.local/share/kwalletd/
+**/.config/gh/hosts.yml
+**/.config/rclone/rclone.conf
+**/.config/**/credentials.json
+**/.config/**/secrets.json
 *.zwc
 *.o
 a.out
